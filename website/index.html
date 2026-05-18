@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ace Web Curator | Terraform Demo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="stars" id="stars"></div>
+
+  <header>
+    <div class="logo">ACE WEB CURATOR</div>
+    <nav>
+      <span>Terraform Demo Site</span>
+    </nav>
+  </header>
+
+  <main>
+    <div class="badge">⚡ Deployed with Terraform</div>
+    <h1>Infrastructure<br/><span>as Code.</span></h1>
+    <p class="subtitle">
+      This site was built and deployed entirely using code — no manual clicks,
+      no AWS console. Just pure automation.
+    </p>
+
+    <a href="https://www.webcurator.co.uk" target="_blank" rel="noopener noreferrer" class="cta-btn">
+      Visit My Main Website
+      <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+        <polyline points="15 3 21 3 21 9"/>
+        <line x1="10" y1="14" x2="21" y2="3"/>
+      </svg>
+    </a>
+
+    <p class="cta-hint">Opens <strong>www.webcurator.co.uk</strong> in a new tab</p>
+
+    <div class="stack">
+      <div class="stack-item" data-tooltip="Infrastructure as Code">
+        <span class="icon">🟪</span> Terraform
+      </div>
+      <div class="stack-item" data-tooltip="AWS S3 + CloudFront + Route 53 + ACM">
+        <span class="icon">🟧</span> Amazon Web Services
+      </div>
+      <div class="stack-item" data-tooltip="CLI & Automation">
+        <span class="icon">🟦</span> PowerShell
+      </div>
+      <div class="stack-item" data-tooltip="AWS Configuration">
+        <span class="icon">🟨</span> AWS CLI
+      </div>
+      <div class="stack-item" data-tooltip="Code Editor">
+        <span class="icon">🟦</span> VS Code
+      </div>
+      <div class="stack-item" data-tooltip="Version Control">
+        <span class="icon">🖤</span> Git
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-left">
+        <strong>Ace Web Curator Limited</strong>
+        <span>Peter Parker</span>
+      </div>
+      <div class="footer-right">
+        Thank you for visiting — this site was fully deployed using Terraform. 🚀
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast">Opening www.webcurator.co.uk...</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
